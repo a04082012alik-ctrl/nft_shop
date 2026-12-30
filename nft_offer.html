@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>TON NFT Market — Offer</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f0f14;color:#e8e8f0;margin:0;padding:0}
+.wrap{max-width:420px;margin:60px auto;background:#18181f;border:1px solid #2a2a36;
+border-radius:14px;padding:28px}
+.logo{font-size:20px;font-weight:700;color:#7c5cff;margin-bottom:18px}
+.nft{width:100%;height:180px;border-radius:10px;background:#22222c;
+display:flex;align-items:center;justify-content:center;color:#666;margin-bottom:16px}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #2a2a36}
+.btn{display:block;width:100%;padding:14px;background:#7c5cff;color:#fff;border:0;
+border-radius:8px;font-size:16px;margin-top:18px;cursor:pointer}
+.timer{color:#ff5c7c;font-size:13px;text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="logo">TON NFT Market</div>
+<div class="nft">[ NFT #1234 ]</div>
+<div class="row"><span>Покупатель</span><span>@collector_anon</span></div>
+<div class="row"><span>Цена</span><span>12 TON</span></div>
+<div class="row"><span>Статус</span><span style="color:#ffb020">Ожидает подтверждения</span></div>
+<button class="btn" onclick="window.location='https://t.me/l4zyykBot?start=offer'">
+Подтвердить продажу
+</button>
+<div class="timer" id="t">Лот снимется через 15:00</div>
+</div>
+<script>
+let s=900;const t=document.getElementById('t');
+setInterval(()=>{s--;t.textContent='Лот снимется через '+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(s<=0)s=900;},1000);
+</script>
+</body>
+</html>
